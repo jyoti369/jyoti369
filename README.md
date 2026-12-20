@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20Infra%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Scalable%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20Infra%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Auth%2C%20Data%20Delivery%2C%20Payments&descAlignY=52&descSize=16&animation=fadeIn"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=800&lines=Scalable%2C+reliable+distributed+systems;M2M+auth%3A+AES-256-GCM+%2B+Lambda;Data+delivery%3A+200%2B+GiB+per+run;250M%2B+record+match+tests;5x+API+latency+cut+%40+Juspay;OSS%3A+keep+%C2%B7+archestra+%C2%B7+nuclei;AIR+11+in+LeetCode+Weekly+307;3%2C000%2B+DSA+problems+solved;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+2179)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=800&lines=Auth%2C+data+delivery%2C+payments;M2M+auth%3A+AES-256-GCM+%2B+Lambda;Data+delivery%3A+200%2B+GiB+per+run;250M%2B+record+match+tests;5x+API+latency+cut+%40+Juspay;OSS%3A+keep+%C2%B7+archestra+%C2%B7+nuclei;India+rank+11%2C+LeetCode+Weekly+307;3%2C000%2B+DSA+problems+solved;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+2179)](https://git.io/typing-svg)
 
 <br/>
 
@@ -32,23 +32,24 @@ public class Debojyoti {
 
     String  name       = "Debojyoti Mandal";
     String  role       = "Software Engineer II @ Deep Sync";
-    String  focus      = "Scalable, reliable distributed systems: auth, data delivery, payments";
+    String  focus      = "Production backends: auth, data delivery, payments";
     String  location   = "Kolkata, India";
 
     String[] currentWork = {
+        "Java/Spring Boot services, Next.js/React apps, Spark/EMR + Snowflake + Databricks data infra",
         "Designed + built M2M auth: opaque API keys, hash validation, AES-256-GCM, Lambda authorizers",
         "Productized data delivery to S3, GCS, Snowflake, Databricks, SFTP; 200+ GiB per run",
         "Led validation across all connectors; 250M+ record match tests; peak-traffic stress tests",
         "Helped drive ClickHouse -> StarRocks while simplifying core APIs",
-        "Earlier: Juspay payments (low latency, fault tolerance, horizontal scale; 5x API latency cut)",
-        "Earlier: Red Hat infra (Terraform, Ansible, AMQ 6 -> 7 migration, -55% S3 cost)"
+        "Earlier: Juspay backend (5x API latency cut, Keycloak OIDC SSO, payment infra)",
+        "Earlier: Red Hat infra apprenticeship (Terraform, Ansible, AMQ 6 -> 7, -55% S3 cost)"
     };
 
     String[] langs    = {"Java", "Go", "Python", "Haskell", "TypeScript", "SQL"};
     String[] data     = {"PostgreSQL", "ClickHouse", "StarRocks", "Snowflake", "Databricks", "Kafka"};
     String[] cloud    = {"AWS (Lambda/S3/EC2)", "GCS", "Docker", "Terraform", "Ansible"};
 
-    String highlight  = "🛡️ LeetCode Guardian (2179) · AIR 11 in Weekly 307 · 3,000+ DSA problems · CodeChef 5★ (peak 2032)";
+    String highlight  = "🛡️ LeetCode Guardian (2179) · India rank 11 in Weekly 307 · 3,000+ DSA problems · CodeChef 5★ (peak 2032)";
 }
 ```
 
@@ -100,14 +101,13 @@ public class Debojyoti {
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
 **Cloud & DevOps**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -137,7 +137,7 @@ public class Debojyoti {
 
 | 🏆 Platform | Handle | Achievement |
 |---|---|---|
-| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian**, **2179 rating** (top ~1%) · **AIR 11** (India), global rank 280 in Weekly Contest 307 |
+| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian**, **2179 rating** (top ~1%) · **India rank 11**, global rank 280 in Weekly Contest 307 |
 | **CodeChef** | [jyoti369](https://www.codechef.com/users/jyoti369) | ⭐⭐⭐⭐⭐ **5 star**, peak **2032** (2020, old rating system) |
 | **Codeforces** | [\_o\_o\_](https://codeforces.com/profile/_o_o_) | **Specialist**, max **1533** |
 | **GeeksforGeeks** | [jyoti369](https://www.geeksforgeeks.org/profile/jyoti369) | 597 problems, 16 articles |
@@ -152,23 +152,25 @@ public class Debojyoti {
 
 ```
 🟣  Deep Sync        Apr 2026 → Present          Software Engineer II
+    ├─ Java/Spring Boot services, Next.js/React apps, Spark/EMR data infra
     ├─ Designed + built M2M auth: opaque API keys, AES-256-GCM, Lambda authorizers
     ├─ Productized data delivery to S3 / GCS / Snowflake / Databricks / SFTP
     ├─ Pipelines validated at 200+ GiB per run; match tests over 250M+ records
     ├─ Led connector validation; ingestion stress tests for peak political season
     ├─ Helped drive ClickHouse → StarRocks while simplifying core APIs
-    └─ Onboarding + legal-acceptance revamp across 3 repos; 60+ PRs in a quarter
+    ├─ Company-wide onboarding + legal-acceptance revamp across 3 repos
+    └─ 60+ merged PRs in a quarter, plus architecture reviews
 
 🔵  Juspay           Feb 2024 → Apr 2026         Software Engineer
     ├─ Payments + onboarding services: low latency, fault tolerance, horizontal scale
     ├─ 5x API latency cut: query planning, index tuning, execution analysis (Haskell, PG)
     ├─ Keycloak OIDC SSO → -40% login tickets, -25% onboarding time
-    ├─ Simplified + scaled core payment services → +200% merchant onboarding success
+    ├─ Worked on core payment infra (simplification, scaling) → contributed to +200% merchant onboarding success
     └─ Architected Xyne automation with RAG + Vespa → -90% onboarding effort
 
-🔴  Red Hat          Aug 2023 → Feb 2024         Software Engineer Trainee
+🔴  Red Hat          Aug 2023 → Feb 2024         Software Engineer Trainee (Apprenticeship)
     ├─ S3 storage classes restructured via Terraform → -55% S3 cost
-    ├─ AMQ 6 → 7 broker migration, minimal downtime, message persistence kept
+    ├─ Worked on AMQ 6 → 7 broker migration, minimal downtime, message persistence kept
     ├─ Fixed 90% of AMQ vulnerabilities; Ansible for EC2 + AMQ
     └─ GitLab CI jobs (auto-tag, ACS scanner)
 
@@ -194,12 +196,6 @@ More small tools: [jyoti369.github.io](https://jyoti369.github.io/)
 ---
 
 ## 📈 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jyoti369&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution+Activity)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
 
 <div align="center">
   <picture>
