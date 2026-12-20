@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20Infrastructure%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20Infra%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Scalable%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=800&lines=Scalable%2C+reliable+backends+%40+Deep+Sync;Data+platform%3A+200%2B+GiB+per+pipeline+run;M2M+auth%3A+AES-256-GCM+%2B+Lambda;5x+API+latency+gain+%40+Juspay;OSS%3A+keep+%C2%B7+archestra+%C2%B7+nuclei;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+2179;CodeChef+5%E2%98%85+%28peak+2032%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=800&lines=Scalable%2C+reliable+distributed+systems;M2M+auth%3A+AES-256-GCM+%2B+Lambda;Data+delivery%3A+200%2B+GiB+per+run;250M%2B+record+match+tests;5x+API+latency+cut+%40+Juspay;OSS%3A+keep+%C2%B7+archestra+%C2%B7+nuclei;AIR+11+in+LeetCode+Weekly+307;3%2C000%2B+DSA+problems+solved;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+2179)](https://git.io/typing-svg)
 
 <br/>
 
@@ -19,7 +19,7 @@
 
 ## 💝 Support my work
 
-If something I've built or contributed to has helped you, consider [becoming a sponsor](https://github.com/sponsors/jyoti369) — it directly funds my weekend OSS time on alerting, monitoring, and developer tooling.
+If something I've built or contributed to has helped you, consider [becoming a sponsor](https://github.com/sponsors/jyoti369). It directly funds my weekend OSS time on alerting, monitoring, and developer tooling.
 
 <a href="https://github.com/sponsors/jyoti369"><img src="https://img.shields.io/github/sponsors/jyoti369?style=for-the-badge&logo=github-sponsors&label=Sponsors&color=EA4AAA" alt="GitHub Sponsors"/></a>
 
@@ -32,21 +32,23 @@ public class Debojyoti {
 
     String  name       = "Debojyoti Mandal";
     String  role       = "Software Engineer II @ Deep Sync";
-    String  focus      = "Backend & infrastructure: distributed systems, auth, data platforms";
+    String  focus      = "Scalable, reliable distributed systems: auth, data delivery, payments";
     String  location   = "Kolkata, India";
 
     String[] currentWork = {
-        "Machine-to-machine auth: opaque API keys, hash validation, AES-256-GCM, Lambda authorizers",
-        "Customer data delivery to S3, GCS, Snowflake, Databricks, SFTP at 200+ GiB per run",
-        "Match tests over 250M+ records; ClickHouse -> StarRocks migration",
-        "Earlier: payments at Juspay (5x latency gain, Keycloak OIDC SSO), infra at Red Hat"
+        "Designed + built M2M auth: opaque API keys, hash validation, AES-256-GCM, Lambda authorizers",
+        "Productized data delivery to S3, GCS, Snowflake, Databricks, SFTP; 200+ GiB per run",
+        "Led validation across all connectors; 250M+ record match tests; peak-traffic stress tests",
+        "Helped drive ClickHouse -> StarRocks while simplifying core APIs",
+        "Earlier: Juspay payments (low latency, fault tolerance, horizontal scale; 5x API latency cut)",
+        "Earlier: Red Hat infra (Terraform, Ansible, AMQ 6 -> 7 migration, -55% S3 cost)"
     };
 
     String[] langs    = {"Java", "Go", "Python", "Haskell", "TypeScript", "SQL"};
     String[] data     = {"PostgreSQL", "ClickHouse", "StarRocks", "Snowflake", "Databricks", "Kafka"};
     String[] cloud    = {"AWS (Lambda/S3/EC2)", "GCS", "Docker", "Terraform", "Ansible"};
 
-    String highlight  = "🛡️ LeetCode Guardian (2179) · CodeChef 5★ (peak 2032) · Codeforces Specialist (1533)";
+    String highlight  = "🛡️ LeetCode Guardian (2179) · AIR 11 in Weekly 307 · 3,000+ DSA problems · CodeChef 5★ (peak 2032)";
 }
 ```
 
@@ -135,12 +137,12 @@ public class Debojyoti {
 
 | 🏆 Platform | Handle | Achievement |
 |---|---|---|
-| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian**, **2179 rating** (top ~1%) · global rank 280 in Weekly Contest 307 |
+| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian**, **2179 rating** (top ~1%) · **AIR 11** (India), global rank 280 in Weekly Contest 307 |
 | **CodeChef** | [jyoti369](https://www.codechef.com/users/jyoti369) | ⭐⭐⭐⭐⭐ **5 star**, peak **2032** (2020, old rating system) |
 | **Codeforces** | [\_o\_o\_](https://codeforces.com/profile/_o_o_) | **Specialist**, max **1533** |
 | **GeeksforGeeks** | [jyoti369](https://www.geeksforgeeks.org/profile/jyoti369) | 597 problems, 16 articles |
 
-**2,000+ problems solved across platforms.**
+**3,000+ DSA problems solved across platforms.**
 
 </div>
 
@@ -150,21 +152,25 @@ public class Debojyoti {
 
 ```
 🟣  Deep Sync        Apr 2026 → Present          Software Engineer II
-    ├─ Machine-to-machine auth: opaque API keys, AES-256-GCM, Lambda authorizers
-    ├─ Data delivery to S3 / GCS / Snowflake / Databricks / SFTP, 200+ GiB per run
-    ├─ Match tests over 250M+ records; helped drive ClickHouse → StarRocks
-    └─ Onboarding + data-use agreement revamp across 3 repos
+    ├─ Designed + built M2M auth: opaque API keys, AES-256-GCM, Lambda authorizers
+    ├─ Productized data delivery to S3 / GCS / Snowflake / Databricks / SFTP
+    ├─ Pipelines validated at 200+ GiB per run; match tests over 250M+ records
+    ├─ Led connector validation; ingestion stress tests for peak political season
+    ├─ Helped drive ClickHouse → StarRocks while simplifying core APIs
+    └─ Onboarding + legal-acceptance revamp across 3 repos; 60+ PRs in a quarter
 
 🔵  Juspay           Feb 2024 → Apr 2026         Software Engineer
-    ├─ Payments + merchant onboarding backend, Haskell + PostgreSQL, 5x latency gain
+    ├─ Payments + onboarding services: low latency, fault tolerance, horizontal scale
+    ├─ 5x API latency cut: query planning, index tuning, execution analysis (Haskell, PG)
     ├─ Keycloak OIDC SSO → -40% login tickets, -25% onboarding time
-    ├─ Payment infra work → +200% merchant onboarding success
-    └─ Xyne automation with RAG + Vespa → -90% onboarding effort
+    ├─ Simplified + scaled core payment services → +200% merchant onboarding success
+    └─ Architected Xyne automation with RAG + Vespa → -90% onboarding effort
 
 🔴  Red Hat          Aug 2023 → Feb 2024         Software Engineer Trainee
-    ├─ S3 storage classes via Terraform → 55% S3 storage saving
-    ├─ GitLab CI jobs (auto-tag, ACS scanner); Ansible for EC2 + AMQ
-    └─ AMQ 6 → 7 with minimal downtime; fixed 90% of AMQ vulnerabilities
+    ├─ S3 storage classes restructured via Terraform → -55% S3 cost
+    ├─ AMQ 6 → 7 broker migration, minimal downtime, message persistence kept
+    ├─ Fixed 90% of AMQ vulnerabilities; Ansible for EC2 + AMQ
+    └─ GitLab CI jobs (auto-tag, ACS scanner)
 
 🟡  Rupeek           Jan 2023 → Jul 2023         SDE Intern
     └─ Node.js REST APIs for external payments; loan + comms backend migrations
@@ -177,6 +183,7 @@ public class Debojyoti {
 | Project | Stack | What |
 |---|---|---|
 | [**retry-math**](https://jyoti369.github.io/retry-math/) | JS, unit tests | Retry amplification across layers, work left running after timeouts, fan-out tail latency |
+| [**membership-program**](https://github.com/jyoti369/membership-program) | Java 17, Spring Boot 3.2, JPA | Take-home assignment: tiered memberships, automatic tier upgrades (strategy pattern), optimistic locking with retry |
 | [**cold-start-sim**](https://jyoti369.github.io/cold-start-sim/) | JS | P50/P95/P99 for the first 100 requests by runtime, deployment and traffic |
 | [**stack-obs-calc**](https://jyoti369.github.io/stack-obs-calc/) | JS | Stack obsolescence risk with EOL dates and migration paths |
 | [**text-to-sql-powerhouse**](https://github.com/jyoti369/text-to-sql-powerhouse) | Node.js, PostgreSQL, Gemini | Questions to SQL, write statements blocked, runs on PostgreSQL |
