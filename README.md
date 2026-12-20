@@ -1,14 +1,16 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%40%20Juspay%20%7C%20Top%201%25%20CP%20%7C%20Java%20%C2%B7%20Go%20%C2%B7%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Infrastructure%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=700&lines=500K%2B+daily+transactions+%40+Juspay+%E2%9A%A1;5x+API+latency+improvement+(sub+50ms);Top+1%25+Competitive+Programmer+%F0%9F%8F%86;CodeChef+5%E2%98%85+%7C+2032+Rating;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+%7C+2179+Rating;3000%2B+Problems+Solved+%F0%9F%92%AA;Java+%7C+Go+%7C+Haskell+%7C+Distributed+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=700&lines=Backend+%2B+infra+%40+Deep+Sync;200%2B+GiB+per+run+customer+data+delivery;Machine-to-machine+auth+%C2%B7+AES-256-GCM+%C2%B7+Lambda+authorizers;5x+API+latency+gain+%40+Juspay;Merged+PRs%3A+keep+%C2%B7+archestra+%C2%B7+nuclei-templates;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+%7C+2179;CodeChef+5%E2%98%85+%28peak+2032%29)](https://git.io/typing-svg)
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jyoti369&color=6366f1&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/jyoti369?style=flat-square&color=6366f1&label=Followers&logo=github)](https://github.com/jyoti369?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/debojyoti-mandal/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jyoti369.github.io%2Fportfolio-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://jyoti369.github.io/portfolio/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-6366f1?style=flat-square&logo=readthedocs&logoColor=white)](https://jyoti369.github.io/portfolio/resume.pdf)
 [![Sponsor](https://img.shields.io/badge/💝_Sponsor_my_OSS_work-EA4AAA?style=flat-square&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jyoti369)
 
 </div>
@@ -29,21 +31,22 @@ If something I've built or contributed to has helped you, consider [becoming a s
 public class Debojyoti {
 
     String  name       = "Debojyoti Mandal";
-    String  role       = "Software Engineer II";
-    String  location   = "Kolkata → Bangalore, India";
+    String  role       = "Software Engineer II @ Deep Sync";
+    String  focus      = "Backend & infrastructure: distributed systems, auth, data platforms";
+    String  location   = "Kolkata, India";
 
     String[] currentWork = {
-        "Distributed microservices — 500K+ daily transactions, 99.99% uptime",
-        "5x API latency improvement with Haskell + PostgreSQL (sub 50ms)",
-        "AI/RAG automation — 90% less manual data retrieval across 4 orgs",
-        "Keycloak OIDC SSO — cut login support tickets by 40%"
+        "Machine-to-machine auth: opaque API keys, hash validation, AES-256-GCM, Lambda authorizers",
+        "Customer data delivery to S3, GCS, Snowflake, Databricks, SFTP at 200+ GiB per run",
+        "Match tests over 250M+ records; ClickHouse -> StarRocks migration",
+        "Earlier: payments at Juspay (5x latency gain, Keycloak OIDC SSO), infra at Red Hat"
     };
 
-    String[] langs    = {"Java", "Go", "Python", "Haskell", "C++", "TypeScript"};
-    String[] cloud    = {"AWS (EC2/S3/SQS)", "Docker", "Kubernetes", "Terraform"};
-    String[] backend  = {"PostgreSQL", "Kafka", "ActiveMQ", "Redis", "REST", "OAuth2"};
+    String[] langs    = {"Java", "Go", "Python", "Haskell", "TypeScript", "SQL"};
+    String[] data     = {"PostgreSQL", "ClickHouse", "StarRocks", "Snowflake", "Databricks", "Kafka"};
+    String[] cloud    = {"AWS (Lambda/S3/EC2)", "GCS", "Docker", "Terraform", "Ansible"};
 
-    String highlight  = "🏆 CodeChef 5★ (2032) · LeetCode Guardian (2179) · AIR 3 CodeStudio · GFG Rank #1";
+    String highlight  = "🛡️ LeetCode Guardian (2179) · CodeChef 5★ (peak 2032) · Codeforces Specialist (1533)";
 }
 ```
 
@@ -111,17 +114,33 @@ public class Debojyoti {
 
 ---
 
+## 🌍 Open Source (merged upstream)
+
+| Project | PR | What |
+|---|---|---|
+| [keephq/keep](https://github.com/keephq/keep) | [#6242](https://github.com/keephq/keep/pull/6242) | Custom dedup rules now apply to pulled alerts in the base provider, so distinct alerts stop getting merged |
+| [keephq/keep](https://github.com/keephq/keep) | [#6243](https://github.com/keephq/keep/pull/6243) | Workflows trigger when an alert is assigned from the UI |
+| [keephq/keep](https://github.com/keephq/keep) | [#6241](https://github.com/keephq/keep/pull/6241) | PagerDuty Events API v2: client and client_url support |
+| [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | [#3732](https://github.com/archestra-ai/archestra/pull/3732) | MCP gateway OAuth for native CLI clients (loopback ports) and user context on tool calls |
+| [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | [#3733](https://github.com/archestra-ai/archestra/pull/3733) | Tool-definition tokens counted in the LLM cost router |
+| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [#15884](https://github.com/projectdiscovery/nuclei-templates/pull/15884) | Detection template for CVE-2026-6118 |
+| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [#15875](https://github.com/projectdiscovery/nuclei-templates/pull/15875) | Detection template for CVE-2026-24423 |
+| [Dokploy/templates](https://github.com/Dokploy/templates) | [#779](https://github.com/Dokploy/templates/pull/779) | Glances system monitoring template |
+
+---
+
 ## 🏅 Competitive Programming
 
 <div align="center">
 
 | 🏆 Platform | Handle | Achievement |
 |---|---|---|
-| **CodeChef** | [jyoti369](https://www.codechef.com/users/jyoti369) | ⭐⭐⭐⭐⭐ **2032 Rating** — Top 1% globally |
-| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian** — **2179 Rating** · AIR 11 Weekly Contest 307 |
-| **Codeforces** | jyoti369 | **1517 Rating** |
-| **GeeksforGeeks** | jyoti369 | **Ranked #1** at institute — **3,000+ problems** solved |
-| **CodeStudio** | jyoti369 | **AIR 3** — Monthly Contest #7 |
+| **LeetCode** | [jyoti369](https://leetcode.com/jyoti369) | 🛡️ **Guardian**, **2179 rating** (top ~1%) · global rank 280 in Weekly Contest 307 |
+| **CodeChef** | [jyoti369](https://www.codechef.com/users/jyoti369) | ⭐⭐⭐⭐⭐ **5 star**, peak **2032** (2020, old rating system) |
+| **Codeforces** | [\_o\_o\_](https://codeforces.com/profile/_o_o_) | **Specialist**, max **1533** |
+| **GeeksforGeeks** | [jyoti369](https://www.geeksforgeeks.org/profile/jyoti369) | 597 problems, 16 articles |
+
+**2,000+ problems solved across platforms.**
 
 </div>
 
@@ -130,30 +149,40 @@ public class Debojyoti {
 ## 💼 Experience
 
 ```
-🔵  Juspay          Feb 2024 → Present          SDE
-    ├─ 500K+ daily txns · 99.99% uptime · horizontal scaling
-    ├─ 5x latency improvement — Haskell + PostgreSQL + index tuning
-    ├─ Keycloak OIDC SSO → -40% login support tickets
-    └─ AI/RAG + Vespa → -90% manual data retrieval across 4 orgs
+🟣  Deep Sync        Apr 2026 → Present          Software Engineer II
+    ├─ Machine-to-machine auth: opaque API keys, AES-256-GCM, Lambda authorizers
+    ├─ Data delivery to S3 / GCS / Snowflake / Databricks / SFTP, 200+ GiB per run
+    ├─ Match tests over 250M+ records; helped drive ClickHouse → StarRocks
+    └─ Onboarding + data-use agreement revamp across 3 repos
 
-🔴  Red Hat          Aug 2023 → Jan 2024         Assoc. SDE
-    ├─ CI/CD modernization → -45 min deploy time, +50% release speed
-    └─ AWS S3 + Terraform + ActiveMQ migration — zero downtime
+🔵  Juspay           Feb 2024 → Apr 2026         Software Engineer
+    ├─ Payments + merchant onboarding backend, Haskell + PostgreSQL, 5x latency gain
+    ├─ Keycloak OIDC SSO → -40% login tickets, -25% onboarding time
+    ├─ Payment infra work → +200% merchant onboarding success
+    └─ Xyne automation with RAG + Vespa → -90% onboarding effort
+
+🔴  Red Hat          Aug 2023 → Feb 2024         Software Engineer Trainee
+    ├─ S3 storage classes via Terraform → 55% S3 storage saving
+    ├─ GitLab CI jobs (auto-tag, ACS scanner); Ansible for EC2 + AMQ
+    └─ AMQ 6 → 7 with minimal downtime; fixed 90% of AMQ vulnerabilities
 
 🟡  Rupeek           Jan 2023 → Jul 2023         SDE Intern
-    ├─ 15+ REST APIs (Node.js) → -60% transaction processing time
-    └─ Backend migration → +75% system throughput
+    └─ Node.js REST APIs for external payments; loan + comms backend migrations
 ```
 
 ---
 
 ## 🚀 Projects
 
-| Project | Stack | Highlights |
+| Project | Stack | What |
 |---|---|---|
-| [**fullstack-kit**](https://github.com/jyoti369/fullstack-kit) | Java | Daily Java practice — DSA, system design, Spring snippets & interview prep |
-| [**Text-to-SQL Engine**](https://github.com/jyoti369/text-to-sql-powerhouse) | Node.js, PostgreSQL, LLMs | 95% accuracy, 500 rps, <200ms p99 |
-| [**Sorting Visualizer**](https://jyoti369.github.io/sorting_visualizer/) | React.js | 8 algorithms, 60 FPS, live demo |
+| [**retry-math**](https://jyoti369.github.io/retry-math/) | JS, unit tests | Retry amplification across layers, work left running after timeouts, fan-out tail latency |
+| [**cold-start-sim**](https://jyoti369.github.io/cold-start-sim/) | JS | P50/P95/P99 for the first 100 requests by runtime, deployment and traffic |
+| [**stack-obs-calc**](https://jyoti369.github.io/stack-obs-calc/) | JS | Stack obsolescence risk with EOL dates and migration paths |
+| [**text-to-sql-powerhouse**](https://github.com/jyoti369/text-to-sql-powerhouse) | Node.js, PostgreSQL, Gemini | Questions to SQL, write statements blocked, runs on PostgreSQL |
+| [**ai-knowledge-agent**](https://github.com/jyoti369/ai-knowledge-agent) | Python, Pinecone | RAG document Q&A with local embeddings |
+
+More small tools: [jyoti369.github.io](https://jyoti369.github.io/)
 
 ---
 
@@ -180,9 +209,10 @@ public class Debojyoti {
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Debojyoti_Mandal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debojyoti-mandal/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jyoti369.github.io%2Fportfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jyoti369.github.io/portfolio/)
 [![Gmail](https://img.shields.io/badge/Gmail-debojyotimandal369-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:debojyotimandal369@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-jyoti369-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/jyoti369)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5★_2032-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/jyoti369)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5★_peak_2032-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/jyoti369)
 
 </div>
 
