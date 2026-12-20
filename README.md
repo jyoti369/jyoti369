@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Infrastructure%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Debojyoti%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20Infrastructure%20Engineer%20%40%20Deep%20Sync%20%7C%20Ex-Juspay%2C%20Red%20Hat%20%7C%20Distributed%20Systems&descAlignY=52&descSize=16&animation=fadeIn"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=700&lines=Backend+%2B+infra+%40+Deep+Sync;200%2B+GiB+per+run+customer+data+delivery;Machine-to-machine+auth+%C2%B7+AES-256-GCM+%C2%B7+Lambda+authorizers;5x+API+latency+gain+%40+Juspay;Merged+PRs%3A+keep+%C2%B7+archestra+%C2%B7+nuclei-templates;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+%7C+2179;CodeChef+5%E2%98%85+%28peak+2032%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=800&lines=Scalable%2C+reliable+backends+%40+Deep+Sync;Data+platform%3A+200%2B+GiB+per+pipeline+run;M2M+auth%3A+AES-256-GCM+%2B+Lambda;5x+API+latency+gain+%40+Juspay;OSS%3A+keep+%C2%B7+archestra+%C2%B7+nuclei;LeetCode+Guardian+%F0%9F%9B%A1%EF%B8%8F+2179;CodeChef+5%E2%98%85+%28peak+2032%29)](https://git.io/typing-svg)
 
 <br/>
 
