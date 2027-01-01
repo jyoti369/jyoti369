@@ -123,7 +123,7 @@ public class Debojyoti {
 | [keephq/keep](https://github.com/keephq/keep) | [#6242](https://github.com/keephq/keep/pull/6242) | Custom dedup rules now apply to pulled alerts in the base provider, so distinct alerts stop getting merged |
 | [keephq/keep](https://github.com/keephq/keep) | [#6243](https://github.com/keephq/keep/pull/6243) | Workflows trigger when an alert is assigned from the UI |
 | [keephq/keep](https://github.com/keephq/keep) | [#6241](https://github.com/keephq/keep/pull/6241) | PagerDuty Events API v2: client and client_url support |
-| [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | [#3732](https://github.com/archestra-ai/archestra/pull/3732) | MCP gateway OAuth for native CLI clients (loopback ports) and user context on tool calls |
+| [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | [#3732](https://github.com/archestra-ai/archestra/pull/3732) | MCP gateway OAuth for native CLI clients (loopback ports) |
 | [archestra-ai/archestra](https://github.com/archestra-ai/archestra) | [#3733](https://github.com/archestra-ai/archestra/pull/3733) | Tool-definition tokens counted in the LLM cost router |
 | [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [#15884](https://github.com/projectdiscovery/nuclei-templates/pull/15884) | Detection template for CVE-2026-6118 |
 | [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [#15875](https://github.com/projectdiscovery/nuclei-templates/pull/15875) | Detection template for CVE-2026-24423 |
